@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">AF Mir Typerboard</string>
+    <string name="ime_service_label">AF Mir Typerboard</string>
+    <string name="ime_subtype_en_us">English (AF Mir Typerboard)</string>
+    <string name="tagline">Smart Auto Typing IME Keyboard</string>
+    <string name="owner_name">Ateeq Rahman</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_sandbox">Sandbox</string>
+    <string name="nav_shortcuts">Shortcuts</string>
+    <string name="nav_pro_pay">Payment</string>
+    <string name="enable_keyboard_title">Enable System Keyboard</string>
+    <string name="enable_keyboard_cta">Enable Keyboard</string>
+    <string name="switch_keyboard_cta">Select Input Method</string>
+    <string name="permission_note">Works across WhatsApp, TikTok, Facebook, Messenger, and other apps once enabled in Phone Settings &gt; Keyboard. Auto-send depends on each app input field support.</string>
+    <string name="payment_account_title">Ateeq Rahman</string>
+    <string name="payment_account_number">03701849710</string>
+    <string name="payment_lock_headline">🔒 APP LOCK HAI - PAYMENT KARO TABHI KHULEGA</string>
+    <string name="payment_wait_message">WAIT KARO - Ateeq Rahman Payment Check Kar Rahe Hain</string>
+    <string name="payment_after_cta">Payment Ke Baad Yahan Click Karo</string>
+    <string name="whatsapp_url">https://wa.me/923701849710?text=Salam%20Ateeq%20Rahman%2C%20Mujhe%20AF%20Mir%20Typerboard%20Chahiye!</string>
+    <string name="block_1_mobile">Ye Account pehle se 1 Mobile me open hai, pehle wale se Logout karo</string>
+    <string name="block_4_mobile">Ye Account pehle se 4 Mobiles me open hai, pehle kisi aik device se Logout karo</string>
+</resources>

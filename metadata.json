@@ -1,0 +1,6 @@
+{
+  "name": "AF Mir Typerboard",
+  "description": "Smart auto typing Android keyboard with Fast Typing Mode, Auto Drop tap-to-send, Auto Nums/Alpha switches, Emoji panel, Floating Typing Panel, and custom shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
